@@ -1,0 +1,555 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00215FE854D631158A1F9F36 /* AutoFill.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6AB3C437BDCDA5826D71BCBC /* AutoFill.swift */; };
+		00D5EA858387413446F12ABC /* Placeholders.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE8C85211E4AAE462C2FD886 /* Placeholders.swift */; };
+		01D35BB2B03579B1BFFC9AE2 /* PhotobookEditorStarterKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8662A7797C3E6E6F551211B8 /* PhotobookEditorStarterKit.swift */; };
+		0B7523F61AF70522348991C0 /* OnLoaded+Photobook.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8939EFE118552B0743EB06C8 /* OnLoaded+Photobook.swift */; };
+		1678CD6D157CF7F90477AD81 /* PhotobookModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DCD992761EF05A2CD8E15FD /* PhotobookModel.swift */; };
+		1823B6EB1DC37A9C1AD1D15E /* BookValidation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8CD6A93E1A06345115628A33 /* BookValidation.swift */; };
+		1D4613AEA24C2B4D89AE9270 /* ChecksView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 168CE35AC14796F19DFFF6F9 /* ChecksView.swift */; };
+		1F4AD14D8895035DC615D107 /* PhotoImport.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF1ACF06CD067AAF63D64AB9 /* PhotoImport.swift */; };
+		22170C5EF75EF8A0CEB68F63 /* PageRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00F8ECF5F061D74BBCD1879 /* PageRenderer.swift */; };
+		2915AFA6862E92FFDB96DFE2 /* PhotobookEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB2E317159339F64DF94B123 /* PhotobookEditorView.swift */; };
+		31481BF79F1DCF0BBF74EF9F /* Secrets.swift in Sources */ = {isa = PBXBuildFile; fileRef = E989CF966627C96E79C760E4 /* Secrets.swift */; };
+		3273A7C2D4F7C7CC54DFC626 /* IMGLYUI in Frameworks */ = {isa = PBXBuildFile; productRef = B5F41D25440D66317D71CDC8 /* IMGLYUI */; };
+		4D448D45B26FCB428C24C688 /* SpotColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEDA01CF7F4A09E670FFD504 /* SpotColors.swift */; };
+		57D6B8BB2244911E85458E89 /* Components+Photobook.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B822E51A92CD83C87082E8A /* Components+Photobook.swift */; };
+		5BD8A7A528B2C201ED0CCD85 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15FB8736D54EAB2CD74B6CDB /* ContentView.swift */; };
+		5D3A37F62B9EFBA80DBEF6FA /* OnCreate+Photobook.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C4F939990B014DCC1C8C982 /* OnCreate+Photobook.swift */; };
+		7F0E6CCE7E088BE20E2B3C4F /* photobook-size-portrait.png in Resources */ = {isa = PBXBuildFile; fileRef = C2C8F18F976B0C3AF24B1716 /* photobook-size-portrait.png */; };
+		8D3C48BF1B53EA753B4BF870 /* Layouts.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5D7AAA9406A418E632EEDED /* Layouts.swift */; };
+		8EE2B809BFFAA4560216C9D9 /* BlockUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC621BE8D2B61CE3F741CD39 /* BlockUtils.swift */; };
+		9F991260B5B7688AE051A6ED /* BookPhotosSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFBD46443929B86D7FB21097 /* BookPhotosSource.swift */; };
+		A14EB2B26640250EF869C96A /* photobook-size-a4-landscape.png in Resources */ = {isa = PBXBuildFile; fileRef = 5C4492AA812036FD9E953304 /* photobook-size-a4-landscape.png */; };
+		A36567F49765394967CF4137 /* PhotoSlots.swift in Sources */ = {isa = PBXBuildFile; fileRef = 516A2B9450DC4AC15ACB6AEF /* PhotoSlots.swift */; };
+		A8B015DE9B185F20A34D2BE8 /* StarterKit_PhotobookEditorApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A758C214FEE6F13D1304397 /* StarterKit_PhotobookEditorApp.swift */; };
+		AD8B9EC6A51B665399B12D1D /* ZoomableScrollView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100AE19212D0B0B99B32327C /* ZoomableScrollView.swift */; };
+		AE95BAC60FAE6A7F3F1C6B08 /* photobook-size-square.png in Resources */ = {isa = PBXBuildFile; fileRef = D22822CA03A8894D1A52F1BB /* photobook-size-square.png */; };
+		BFC24824B2F8C99E9FAD0569 /* CreatingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67EDD7DA085DDE5D383D5A43 /* CreatingView.swift */; };
+		C51F36FE17C1E825E9EC403B /* BookPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11F0DB5B3E9ACEC020220A19 /* BookPreviewView.swift */; };
+		D829ECF17B249766C9F350C4 /* photobook-style-chic.png in Resources */ = {isa = PBXBuildFile; fileRef = CBF4784A03338002430FB395 /* photobook-style-chic.png */; };
+		DEF9117D1C1F8EEF29D7AB1D /* BookPages.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22E39C3D77EEF2DEF10DCCFA /* BookPages.swift */; };
+		E01E41C5624B7B38AB0747FD /* LayoutPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D6FAF385F38795C4C3A6D38 /* LayoutPickerView.swift */; };
+		E10D4EBD8D7D58D34E337B8D /* PhotobookContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5150AB7296F57DFEAD29ACAC /* PhotobookContent.swift */; };
+		E19288570C974E0D86F3CAAE /* photobook-style-playful.png in Resources */ = {isa = PBXBuildFile; fileRef = C96745C754D4608F7AD157DC /* photobook-style-playful.png */; };
+		E37B97CE2C8A93EC4A4A96C4 /* photobook-size-a4.png in Resources */ = {isa = PBXBuildFile; fileRef = 03792D8807AFA5B6C0A8A15F /* photobook-size-a4.png */; };
+		EC5DAE30A8BD7C8788D4779E /* CreateBookView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A72D4AB2CDC82E99889964D7 /* CreateBookView.swift */; };
+		ED58890942036F35D6826CB9 /* PhotobookStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6B9E5AFACC5CFBC0D0BE8AF /* PhotobookStore.swift */; };
+		EEAD897CD1EA07DC0940DFF4 /* PhotobookEditorConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = D68DB18AA08B8A3BBF0CCBAF /* PhotobookEditorConfiguration.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		03792D8807AFA5B6C0A8A15F /* photobook-size-a4.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "photobook-size-a4.png"; sourceTree = "<group>"; };
+		0DCD992761EF05A2CD8E15FD /* PhotobookModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotobookModel.swift; sourceTree = "<group>"; };
+		100AE19212D0B0B99B32327C /* ZoomableScrollView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZoomableScrollView.swift; sourceTree = "<group>"; };
+		11F0DB5B3E9ACEC020220A19 /* BookPreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookPreviewView.swift; sourceTree = "<group>"; };
+		15FB8736D54EAB2CD74B6CDB /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		168CE35AC14796F19DFFF6F9 /* ChecksView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChecksView.swift; sourceTree = "<group>"; };
+		22E39C3D77EEF2DEF10DCCFA /* BookPages.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookPages.swift; sourceTree = "<group>"; };
+		297F5F0D130AB8CD48DDA3B6 /* StarterKit-PhotobookEditor.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = "StarterKit-PhotobookEditor.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		5150AB7296F57DFEAD29ACAC /* PhotobookContent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotobookContent.swift; sourceTree = "<group>"; };
+		516A2B9450DC4AC15ACB6AEF /* PhotoSlots.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoSlots.swift; sourceTree = "<group>"; };
+		5C4492AA812036FD9E953304 /* photobook-size-a4-landscape.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "photobook-size-a4-landscape.png"; sourceTree = "<group>"; };
+		5D6FAF385F38795C4C3A6D38 /* LayoutPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LayoutPickerView.swift; sourceTree = "<group>"; };
+		67EDD7DA085DDE5D383D5A43 /* CreatingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreatingView.swift; sourceTree = "<group>"; };
+		6AB3C437BDCDA5826D71BCBC /* AutoFill.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AutoFill.swift; sourceTree = "<group>"; };
+		6B822E51A92CD83C87082E8A /* Components+Photobook.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Components+Photobook.swift"; sourceTree = "<group>"; };
+		7A758C214FEE6F13D1304397 /* StarterKit_PhotobookEditorApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StarterKit_PhotobookEditorApp.swift; sourceTree = "<group>"; };
+		7C4F939990B014DCC1C8C982 /* OnCreate+Photobook.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "OnCreate+Photobook.swift"; sourceTree = "<group>"; };
+		8662A7797C3E6E6F551211B8 /* PhotobookEditorStarterKit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotobookEditorStarterKit.swift; sourceTree = "<group>"; };
+		8939EFE118552B0743EB06C8 /* OnLoaded+Photobook.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "OnLoaded+Photobook.swift"; sourceTree = "<group>"; };
+		8CD6A93E1A06345115628A33 /* BookValidation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookValidation.swift; sourceTree = "<group>"; };
+		A72D4AB2CDC82E99889964D7 /* CreateBookView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateBookView.swift; sourceTree = "<group>"; };
+		AE8C85211E4AAE462C2FD886 /* Placeholders.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Placeholders.swift; sourceTree = "<group>"; };
+		BF1ACF06CD067AAF63D64AB9 /* PhotoImport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoImport.swift; sourceTree = "<group>"; };
+		C00F8ECF5F061D74BBCD1879 /* PageRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageRenderer.swift; sourceTree = "<group>"; };
+		C2C8F18F976B0C3AF24B1716 /* photobook-size-portrait.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "photobook-size-portrait.png"; sourceTree = "<group>"; };
+		C96745C754D4608F7AD157DC /* photobook-style-playful.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "photobook-style-playful.png"; sourceTree = "<group>"; };
+		CBF4784A03338002430FB395 /* photobook-style-chic.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "photobook-style-chic.png"; sourceTree = "<group>"; };
+		D22822CA03A8894D1A52F1BB /* photobook-size-square.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "photobook-size-square.png"; sourceTree = "<group>"; };
+		D5D7AAA9406A418E632EEDED /* Layouts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Layouts.swift; sourceTree = "<group>"; };
+		D68DB18AA08B8A3BBF0CCBAF /* PhotobookEditorConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotobookEditorConfiguration.swift; sourceTree = "<group>"; };
+		D6B9E5AFACC5CFBC0D0BE8AF /* PhotobookStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotobookStore.swift; sourceTree = "<group>"; };
+		DFBD46443929B86D7FB21097 /* BookPhotosSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookPhotosSource.swift; sourceTree = "<group>"; };
+		E989CF966627C96E79C760E4 /* Secrets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Secrets.swift; sourceTree = "<group>"; };
+		EB2E317159339F64DF94B123 /* PhotobookEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotobookEditorView.swift; sourceTree = "<group>"; };
+		EEDA01CF7F4A09E670FFD504 /* SpotColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpotColors.swift; sourceTree = "<group>"; };
+		FC621BE8D2B61CE3F741CD39 /* BlockUtils.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlockUtils.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		59F18FF7810265B6B0CD2627 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3273A7C2D4F7C7CC54DFC626 /* IMGLYUI in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0DC45262530F5D095B6CAB4A /* Editor */ = {
+			isa = PBXGroup;
+			children = (
+				6B822E51A92CD83C87082E8A /* Components+Photobook.swift */,
+				7C4F939990B014DCC1C8C982 /* OnCreate+Photobook.swift */,
+				8939EFE118552B0743EB06C8 /* OnLoaded+Photobook.swift */,
+				D68DB18AA08B8A3BBF0CCBAF /* PhotobookEditorConfiguration.swift */,
+				D6B9E5AFACC5CFBC0D0BE8AF /* PhotobookStore.swift */,
+			);
+			path = Editor;
+			sourceTree = "<group>";
+		};
+		216A16262FD773DB19C8671D /* Screens */ = {
+			isa = PBXGroup;
+			children = (
+				11F0DB5B3E9ACEC020220A19 /* BookPreviewView.swift */,
+				168CE35AC14796F19DFFF6F9 /* ChecksView.swift */,
+				A72D4AB2CDC82E99889964D7 /* CreateBookView.swift */,
+				67EDD7DA085DDE5D383D5A43 /* CreatingView.swift */,
+				5D6FAF385F38795C4C3A6D38 /* LayoutPickerView.swift */,
+				EB2E317159339F64DF94B123 /* PhotobookEditorView.swift */,
+				100AE19212D0B0B99B32327C /* ZoomableScrollView.swift */,
+			);
+			path = Screens;
+			sourceTree = "<group>";
+		};
+		2E4C1CFCC397C99B6A8FBC78 /* Render */ = {
+			isa = PBXGroup;
+			children = (
+				C00F8ECF5F061D74BBCD1879 /* PageRenderer.swift */,
+			);
+			path = Render;
+			sourceTree = "<group>";
+		};
+		715FFBDD381C65D335080700 /* StarterKit */ = {
+			isa = PBXGroup;
+			children = (
+				8662A7797C3E6E6F551211B8 /* PhotobookEditorStarterKit.swift */,
+				BE7D2A15EC877646D9557CEA /* Content */,
+				0DC45262530F5D095B6CAB4A /* Editor */,
+				96920090ABB800C239F75DC4 /* Model */,
+				9E9222035D145E98795939B9 /* Photo */,
+				2E4C1CFCC397C99B6A8FBC78 /* Render */,
+				CDB2F2A262B88B3FFEC49343 /* Resources */,
+				D6A12D9DDF92760DEB3EFE87 /* Scene */,
+				216A16262FD773DB19C8671D /* Screens */,
+				FE6F76799A3EF2CAFD07F3C5 /* Validation */,
+			);
+			path = StarterKit;
+			sourceTree = "<group>";
+		};
+		96920090ABB800C239F75DC4 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				0DCD992761EF05A2CD8E15FD /* PhotobookModel.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		9E9222035D145E98795939B9 /* Photo */ = {
+			isa = PBXGroup;
+			children = (
+				BF1ACF06CD067AAF63D64AB9 /* PhotoImport.swift */,
+			);
+			path = Photo;
+			sourceTree = "<group>";
+		};
+		A05D647EF1FE03D35E45A663 /* StarterKit-PhotobookEditor */ = {
+			isa = PBXGroup;
+			children = (
+				15FB8736D54EAB2CD74B6CDB /* ContentView.swift */,
+				E989CF966627C96E79C760E4 /* Secrets.swift */,
+				7A758C214FEE6F13D1304397 /* StarterKit_PhotobookEditorApp.swift */,
+			);
+			path = "StarterKit-PhotobookEditor";
+			sourceTree = "<group>";
+		};
+		B052DF3E659075250DBC8DE6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				297F5F0D130AB8CD48DDA3B6 /* StarterKit-PhotobookEditor.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BE7D2A15EC877646D9557CEA /* Content */ = {
+			isa = PBXGroup;
+			children = (
+				5150AB7296F57DFEAD29ACAC /* PhotobookContent.swift */,
+			);
+			path = Content;
+			sourceTree = "<group>";
+		};
+		CDB2F2A262B88B3FFEC49343 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				5C4492AA812036FD9E953304 /* photobook-size-a4-landscape.png */,
+				03792D8807AFA5B6C0A8A15F /* photobook-size-a4.png */,
+				C2C8F18F976B0C3AF24B1716 /* photobook-size-portrait.png */,
+				D22822CA03A8894D1A52F1BB /* photobook-size-square.png */,
+				CBF4784A03338002430FB395 /* photobook-style-chic.png */,
+				C96745C754D4608F7AD157DC /* photobook-style-playful.png */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		D6A12D9DDF92760DEB3EFE87 /* Scene */ = {
+			isa = PBXGroup;
+			children = (
+				6AB3C437BDCDA5826D71BCBC /* AutoFill.swift */,
+				FC621BE8D2B61CE3F741CD39 /* BlockUtils.swift */,
+				22E39C3D77EEF2DEF10DCCFA /* BookPages.swift */,
+				DFBD46443929B86D7FB21097 /* BookPhotosSource.swift */,
+				D5D7AAA9406A418E632EEDED /* Layouts.swift */,
+				516A2B9450DC4AC15ACB6AEF /* PhotoSlots.swift */,
+				AE8C85211E4AAE462C2FD886 /* Placeholders.swift */,
+				EEDA01CF7F4A09E670FFD504 /* SpotColors.swift */,
+			);
+			path = Scene;
+			sourceTree = "<group>";
+		};
+		ECB95B157BDB77A8E657A197 = {
+			isa = PBXGroup;
+			children = (
+				715FFBDD381C65D335080700 /* StarterKit */,
+				A05D647EF1FE03D35E45A663 /* StarterKit-PhotobookEditor */,
+				B052DF3E659075250DBC8DE6 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FE6F76799A3EF2CAFD07F3C5 /* Validation */ = {
+			isa = PBXGroup;
+			children = (
+				8CD6A93E1A06345115628A33 /* BookValidation.swift */,
+			);
+			path = Validation;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		39F2F77FC5D051F519AD5A1A /* StarterKit-PhotobookEditor */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 05D078506538A4884EFEADFA /* Build configuration list for PBXNativeTarget "StarterKit-PhotobookEditor" */;
+			buildPhases = (
+				B4FF18B89DA89391F1DEFF17 /* Sources */,
+				6565C1E39F417B49FCD11527 /* Resources */,
+				59F18FF7810265B6B0CD2627 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "StarterKit-PhotobookEditor";
+			packageProductDependencies = (
+				B5F41D25440D66317D71CDC8 /* IMGLYUI */,
+			);
+			productName = "StarterKit-PhotobookEditor";
+			productReference = 297F5F0D130AB8CD48DDA3B6 /* StarterKit-PhotobookEditor.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9DDE1DDB8D3D61BC886AB608 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 3EA5455A7550C73AB390D75B /* Build configuration list for PBXProject "StarterKit-PhotobookEditor" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = ECB95B157BDB77A8E657A197;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				408C30281351645D88DBBA1A /* XCRemoteSwiftPackageReference "IMGLYUI-swift" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B052DF3E659075250DBC8DE6 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				39F2F77FC5D051F519AD5A1A /* StarterKit-PhotobookEditor */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6565C1E39F417B49FCD11527 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A14EB2B26640250EF869C96A /* photobook-size-a4-landscape.png in Resources */,
+				E37B97CE2C8A93EC4A4A96C4 /* photobook-size-a4.png in Resources */,
+				7F0E6CCE7E088BE20E2B3C4F /* photobook-size-portrait.png in Resources */,
+				AE95BAC60FAE6A7F3F1C6B08 /* photobook-size-square.png in Resources */,
+				D829ECF17B249766C9F350C4 /* photobook-style-chic.png in Resources */,
+				E19288570C974E0D86F3CAAE /* photobook-style-playful.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B4FF18B89DA89391F1DEFF17 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				00215FE854D631158A1F9F36 /* AutoFill.swift in Sources */,
+				8EE2B809BFFAA4560216C9D9 /* BlockUtils.swift in Sources */,
+				DEF9117D1C1F8EEF29D7AB1D /* BookPages.swift in Sources */,
+				9F991260B5B7688AE051A6ED /* BookPhotosSource.swift in Sources */,
+				C51F36FE17C1E825E9EC403B /* BookPreviewView.swift in Sources */,
+				1823B6EB1DC37A9C1AD1D15E /* BookValidation.swift in Sources */,
+				1D4613AEA24C2B4D89AE9270 /* ChecksView.swift in Sources */,
+				57D6B8BB2244911E85458E89 /* Components+Photobook.swift in Sources */,
+				5BD8A7A528B2C201ED0CCD85 /* ContentView.swift in Sources */,
+				EC5DAE30A8BD7C8788D4779E /* CreateBookView.swift in Sources */,
+				BFC24824B2F8C99E9FAD0569 /* CreatingView.swift in Sources */,
+				E01E41C5624B7B38AB0747FD /* LayoutPickerView.swift in Sources */,
+				8D3C48BF1B53EA753B4BF870 /* Layouts.swift in Sources */,
+				5D3A37F62B9EFBA80DBEF6FA /* OnCreate+Photobook.swift in Sources */,
+				0B7523F61AF70522348991C0 /* OnLoaded+Photobook.swift in Sources */,
+				22170C5EF75EF8A0CEB68F63 /* PageRenderer.swift in Sources */,
+				1F4AD14D8895035DC615D107 /* PhotoImport.swift in Sources */,
+				A36567F49765394967CF4137 /* PhotoSlots.swift in Sources */,
+				E10D4EBD8D7D58D34E337B8D /* PhotobookContent.swift in Sources */,
+				EEAD897CD1EA07DC0940DFF4 /* PhotobookEditorConfiguration.swift in Sources */,
+				01D35BB2B03579B1BFFC9AE2 /* PhotobookEditorStarterKit.swift in Sources */,
+				2915AFA6862E92FFDB96DFE2 /* PhotobookEditorView.swift in Sources */,
+				1678CD6D157CF7F90477AD81 /* PhotobookModel.swift in Sources */,
+				ED58890942036F35D6826CB9 /* PhotobookStore.swift in Sources */,
+				00D5EA858387413446F12ABC /* Placeholders.swift in Sources */,
+				31481BF79F1DCF0BBF74EF9F /* Secrets.swift in Sources */,
+				4D448D45B26FCB428C24C688 /* SpotColors.swift in Sources */,
+				A8B015DE9B185F20A34D2BE8 /* StarterKit_PhotobookEditorApp.swift in Sources */,
+				AD8B9EC6A51B665399B12D1D /* ZoomableScrollView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0271A2117DFB88039B150C2F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_NSCameraUsageDescription = "The photo library can take a photo with the camera for the photobook.";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "ly.img.starterkit.photobook-editor";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		44650EE874DDAAED789B25F9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		9DE7A7F2BF5982B8EEB7B012 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_NSCameraUsageDescription = "The photo library can take a photo with the camera for the photobook.";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "ly.img.starterkit.photobook-editor";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		AD6FB650162162A00A38FFE7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		05D078506538A4884EFEADFA /* Build configuration list for PBXNativeTarget "StarterKit-PhotobookEditor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0271A2117DFB88039B150C2F /* Debug */,
+				9DE7A7F2BF5982B8EEB7B012 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		3EA5455A7550C73AB390D75B /* Build configuration list for PBXProject "StarterKit-PhotobookEditor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				44650EE874DDAAED789B25F9 /* Debug */,
+				AD6FB650162162A00A38FFE7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		408C30281351645D88DBBA1A /* XCRemoteSwiftPackageReference "IMGLYUI-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/imgly/IMGLYUI-swift.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.88.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		B5F41D25440D66317D71CDC8 /* IMGLYUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 408C30281351645D88DBBA1A /* XCRemoteSwiftPackageReference "IMGLYUI-swift" */;
+			productName = IMGLYUI;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 9DDE1DDB8D3D61BC886AB608 /* Project object */;
+}
